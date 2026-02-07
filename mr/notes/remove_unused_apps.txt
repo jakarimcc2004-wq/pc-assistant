@@ -1,0 +1,4 @@
+1. Open Control Panel
+2. Click on 'Programs and Features'
+3. Sort by 'Last Used'
+4. Uninstall unused apps
